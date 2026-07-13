@@ -1,0 +1,111 @@
+        body{
+            background:linear-gradient(135deg,#ffc0f1,#ff527d);
+        }
+
+        .hero{
+            background:linear-gradient(135deg,#ffc0f1,#ff527d);
+            color:white;
+            padding:70px 0;
+.hero h1{
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h4{
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.hero p{
+    font-size: 18px;
+    font-weight: 300;
+}
+        }
+
+        .profile{
+            width:200px;
+            height:200px;
+            object-fit:cover;
+            border-radius:50%;
+            border:6px solid rgb(253, 30, 153);
+            box-shadow:0px 5px 15px rgba(0,0,0,.3);
+        }
+
+        .nama-saya{
+            font-family: 'Poppins', cursive;
+            font-size: 40px;
+            color: #ff2793;
+            font-weight:400;
+            letter-spacing:1px;
+        }
+
+        .card{
+            border:none;
+            border-radius:15px;
+            box-shadow:0px 5px 10px rgba(0,0,0,.1);
+        }
+
+        footer{
+            background:linear-gradient(135deg,#ffc0f1,#ff527d);
+            color:white;
+            padding:20px;
+        }
+
+        #kontak{
+    background: #FFF5FB;
+    padding: 40px 0;
+}
+
+#kontak .card{
+    max-width: 700px;     /* Card lebih kecil */
+    margin: auto;
+    border: none;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(238, 49, 166, 0.15);
+}
+
+#kontak h2{
+    color: #ff539a;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.contact-icon{
+    font-size: 35px;       /* Sebelumnya 45px */
+    color: #ff4ba5;
+    transition: .3s;
+}
+
+.contact-icon:hover{
+    transform: scale(1.1);
+    color:#ff69b4;
+}
+
+.contact-title{
+    font-size:18px;
+    font-weight:bold;
+    color:#ff43aa;
+    margin-top:10px;
+}
+
+.contact-text{
+    font-size:15px;
+    color:#666;
+}
+
+.navbar-brand{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link{
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #FFD6F3 !important;
+}
